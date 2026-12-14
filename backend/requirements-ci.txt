@@ -1,0 +1,8 @@
+fastapi
+pydantic
+pydantic-settings
+SQLAlchemy
+uvicorn
+psycopg[binary]
+pytest
+httpx
